@@ -3,9 +3,9 @@
 Kit montado para o case técnico de Analista de Requisitos (RNP/USDE).
 Mostra como migrar requisitos de um sistema legado documentado em RUP para o Scrum, usando a especificação como fonte única da verdade e agentes de IA (Claude Code) que propõem, enquanto as pessoas decidem.
 
-**Em 1 minuto:** o agente revisor achando problemas num rascunho (56 s, sem som, com legendas). Clique na imagem para assistir.
+**Em 1 minuto:** o agente revisor achando problemas num rascunho (56 s, sem som, com legendas).
 
-[![Vídeo: o agente revisor achando problemas num rascunho](docs/demo/video_revisor_capa.png)](docs/demo/video_revisor.mp4)
+https://github.com/user-attachments/assets/ab73c10e-c01e-49f8-831a-9e827288b456
 
 Montado a partir da resposta real do agente, rodada em 07/12/2026.
 
