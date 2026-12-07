@@ -1,0 +1,13 @@
+# Histórico de versões
+
+Cada mudança na especificação vira um commit com o motivo (regra 6 do `CLAUDE.md`).
+Este arquivo resume o que cada versão trouxe.
+
+## v1.0 — dezembro de 2026
+Versão enviada junto com o case técnico (RNP/USDE).
+
+- 4 agentes, cada um com uma só tarefa: analista de histórias, revisor de verificabilidade, rastreador e gerador de testes.
+- Regras comuns a todos os agentes em `CLAUDE.md`: não inventar, critérios em EARS, nada entra sem aprovação humana.
+- Especificação do épico 1 (Reserva): caso de uso UC01, histórias US-01 a US-06, catálogo de regras RN-01 a RN-06 e modelo de domínio.
+- Decisões, suposições e o que fica fora do MVP em `docs/DESIGN.md`.
+- Demonstração completa do pedido "cancelar reserva": rascunho, revisão, rastreio, aprovação humana e 7 cenários de teste.
