@@ -25,7 +25,7 @@ Como solicitante, quero cancelar uma reserva confirmada, para liberar o ativo qu
 - Se quem pede o cancelamento não for o solicitante nem o gestor do ativo, então o sistema deve negar a operação.
 (Alterar reserva virou história separada, ainda sem fluxo no UC01.)
 
-## US-05 Confirmação e lembretes  (origem: UC01 passo 7)
+## US-05 Confirmação e lembretes  (origem: UC01 passo 7; RN: a definir)
 Como solicitante, quero receber confirmação e lembrete da reserva, para não perder o horário.
 - Quando a reserva for confirmada, o sistema deve enviar e-mail de confirmação.
 - Quando faltarem 24 horas para o início, o sistema deve enviar lembrete (prazo a validar).

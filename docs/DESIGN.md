@@ -22,3 +22,4 @@ S1 documentação RUP utilizável; S2 existe PO do negócio; S3 domínio ilustra
 - Qual o prazo máximo de resposta aceitável na confirmação da reserva? (proposta: 3 s para 95%)
 - Qual antecedência mínima e máxima para reservar?
 - Quem aprova quando o gestor do ativo está ausente?
+- Qual regra sustenta a US-05? Por exemplo: com que antecedência sai o lembrete e por qual canal. (achado pela conferência automática)

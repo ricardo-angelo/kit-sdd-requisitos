@@ -1,0 +1,19 @@
+name: Conferir especificação
+
+# Roda a cada mudança e em cada pull request.
+# Não usa IA: confere a forma (origem, regra e EARS). O conteúdo quem aprova é a pessoa.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Conferir histórias e critérios
+        run: python scripts/conferir_spec.py
