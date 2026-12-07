@@ -29,6 +29,7 @@ Caso de uso (legado)
 | `docs/demo/` | Um exemplo completo rodado no kit: o pedido "cancelar reserva", do rascunho à aprovação. |
 | `docs/tests/` | Cenários de teste (Gherkin) gerados a partir dos critérios aprovados. |
 | `prompts/` | Pedidos prontos para usar cada agente. |
+| `scripts/` | Conferência automática da especificação, sem IA. |
 
 ## Comece pelo exemplo
 
@@ -46,6 +47,16 @@ Os agentes acharam isso antes do desenvolvimento; o PO respondeu e eu aprovei o 
    - "Use o agente gerador-casos-teste nos critérios aprovados."
 
 O resultado pode variar um pouco a cada execução. Por isso existe a revisão humana.
+
+## Duas proteções além da IA
+
+**Conferência automática (sem IA).** A cada mudança, o GitHub roda `scripts/conferir_spec.py`.
+Ele confere a forma do épico: toda história tem origem no caso de uso, cita uma regra (RN) e tem critérios em EARS.
+Se faltar algo, a mudança fica vermelha. Na primeira execução ele achou uma lacuna real: a US-05 estava sem regra. Ela ficou marcada como pendente, com a pergunta em `docs/DESIGN.md`.
+Para rodar no seu computador: `python scripts/conferir_spec.py`.
+
+**Aprovação humana como pull request.** A IA propõe numa branch e abre um pull request. Eu reviso e faço o merge.
+Exemplo real: o [pull request #1](https://github.com/ricardo-angelo/kit-sdd-requisitos/pull/1), com o rascunho da US-07 Alterar reserva e 6 perguntas para o PO.
 
 ## Autor
 

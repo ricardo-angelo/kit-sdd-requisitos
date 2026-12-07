@@ -3,6 +3,11 @@
 Cada mudança na especificação vira um commit com o motivo (regra 6 do `CLAUDE.md`).
 Este arquivo resume o que cada versão trouxe.
 
+## Em andamento (vai virar v1.1)
+- Conferência automática da especificação, sem IA (`scripts/conferir_spec.py`), rodando no GitHub a cada mudança.
+- A conferência achou a US-05 sem regra de negócio: marcada "RN: a definir" e a pergunta foi para `docs/DESIGN.md`.
+- Rascunho da US-07 Alterar reserva proposto pela IA em pull request, aguardando minha aprovação.
+
 ## v1.0 — dezembro de 2026
 Versão enviada junto com o case técnico (RNP/USDE).
 
